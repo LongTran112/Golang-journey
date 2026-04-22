@@ -1,0 +1,3 @@
+module journey/05_advanced_engineering/02_dependency_injection_patterns
+
+go 1.23
